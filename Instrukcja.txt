@@ -1,0 +1,20 @@
+Program należy uruchamiać za pomocą komendy: python forest_fire.py
+Plik z rozszerzeniem .py został dodany w celu zajrzenia w kod źródłowy programu.
+Aby skompilować kod źródłowy należy mieć zainstalowany język python na komputerze.
+Można to zrobić korzystając z poniższego adresu:
+https://www.python.org/downloads/windows/
+
+Instrukcja skompilowania pliku .py:
+
+Należy mieć zainstalowane biblioteki:
+matplotlib
+pysimplegui
+numpy
+
+Do ich instalacji należy użyć poniższych poleceń:
+pip install matplotlib
+pip install pysimplegui
+pip install numpy
+
+Po zainstalowaniu powyższych bibliotek, 
+można skompilować program używając komendę: python forest_fire.py
